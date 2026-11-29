@@ -10,6 +10,11 @@
   "cat": "新手入門"
  },
  {
+  "slug": "static-pet-guide",
+  "title": "寵物指南",
+  "cat": "新手入門"
+ },
+ {
   "slug": "static-pc-setup",
   "title": "遊戲電腦設定注意事項",
   "cat": "新手入門"
