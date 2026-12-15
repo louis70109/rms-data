@@ -135,6 +135,11 @@
   "cat": "加血與洗血"
  },
  {
+  "slug": "static-hp-wash-calc",
+  "title": "洗血計算機（依 AP 重置表）",
+  "cat": "加血與洗血"
+ },
+ {
   "slug": "static-spring-of-youth",
   "title": "青春之泉（Water from the Spring of Youth）任務攻略",
   "cat": "加血與洗血"
