@@ -125,6 +125,11 @@
   "cat": "技能書"
  },
  {
+  "slug": "static-skill-changes-p1",
+  "title": "技能改動第一階段（Update 97）",
+  "cat": "技能書"
+ },
+ {
   "slug": "static-unwashed-hp",
   "title": "不洗點也能玩：HP 洗點在 2024 還需要嗎？（中文整理）",
   "cat": "加血與洗血"
@@ -312,6 +317,11 @@
  {
   "slug": "static-easter-2024",
   "title": "復活節活動 2024（季節限定）",
+  "cat": "活動"
+ },
+ {
+  "slug": "static-events-2026",
+  "title": "2026 活動與版本紀錄",
   "cat": "活動"
  },
  {
