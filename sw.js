@@ -1,4 +1,4 @@
-/* RMS 攻略庫 Service Worker（由 build_spa.py 以內容雜湊替換 c5a62a91dfc4 後輸出為 sw.js）
+/* RMS 攻略庫 Service Worker（由 build_spa.py 以內容雜湊替換 7a2a1184b22a 後輸出為 sw.js）
  *
  * 策略
  *  - 殼（index.html、manifest、圖示）：安裝時預先快取；導覽請求「網路優先、失敗用快取」，
@@ -9,7 +9,7 @@
  *  - 內容更新 → VERSION 改變 → 新 SW 啟用時刪除舊的殼快取。
  *  - 若曾「原地替換」同名圖片，請把 ASSET_CACHE 的版本號 +1。
  */
-const VERSION = "c5a62a91dfc4";
+const VERSION = "7a2a1184b22a";
 const CORE_CACHE = "rms-core-" + VERSION;
 const ASSET_CACHE = "rms-assets-v1";
 const CORE_URLS = [
@@ -61,6 +61,9 @@ self.addEventListener("fetch", (event) => {
     );
     return;
   }
+
+  // 影片不經過 SW：播放器用 Range 分段請求，快取的完整回應會讓 iOS 無法播放
+  if (url.pathname.endsWith(".mp4")) return;
 
   // 圖片等資源：快取優先
   if (url.pathname.includes("/assets/")) {
